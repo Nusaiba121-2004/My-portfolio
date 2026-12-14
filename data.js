@@ -8,7 +8,7 @@ const PORTFOLIO = {
   photo: "assets/images/profile.jpg",
   cvFile: "assets/cv/Nusaiba.pdf",
 
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xwlbblvz",
   
 contact: {
   email: "ajfnusaiba2004@gmail.com",
