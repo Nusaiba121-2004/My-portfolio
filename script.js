@@ -78,6 +78,15 @@
         ${e.highlights ? `<ul>${e.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
       </div></li>`).join("");
 
+    /* ---------- Academic Performance ---------- */
+  $("#academicGrid").innerHTML = D.academicPerformance.map((a) => `
+    <div class="card card--info reveal">
+      ${icon("award")}
+      <small>${esc(a.semester)}</small>
+      <strong>GPA: ${esc(a.gpa)}</strong>
+    </div>
+  `).join("");
+
   /* ---------- Skills ---------- */
   $("#skillNote").textContent = D.skillNote;
   const lvl = { "Beginner": 1, "Basic Knowledge": 2 };
