@@ -36,12 +36,23 @@ education: [
     lines: [
   "Faculty of Technological Studies",
   "Department of Information and Communication Technology",
-  "Level 1 – Semester 1 GPA: 3.77",
-  "Level 1 – Semester 2 GPA: 3.91",
-  "Level 2 – Semester 1 GPA: 3.89"
 ],
     status: "Undergraduate Student",
     period: "2023 – Present"
+  }
+],
+  academicPerformance: [
+  {
+    semester: "Level 1 – Semester 1",
+    gpa: "3.77"
+  },
+  {
+    semester: "Level 1 – Semester 2",
+    gpa: "3.91"
+  },
+  {
+    semester: "Level 2 – Semester 1",
+    gpa: "3.89"
   }
 ],
 
@@ -136,5 +147,5 @@ education: [
 
   languages: ["Tamil", "English"],
 
-  nav: [["home","Home"],["about","About"],["education","Education"],["skills","Skills"],["projects","Projects"],["learning","Learning"],["activities","Activities"],["contact","Contact"]]
+  nav: [["home","Home"],["about","About"],["education","Education"],["academic", "Academic Performance"],["skills","Skills"],["projects","Projects"],["learning","Learning"],["activities","Activities"],["contact","Contact"]]
 };
