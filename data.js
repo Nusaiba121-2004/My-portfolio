@@ -34,9 +34,12 @@ education: [
   {
     institution: "University of Vavuniya",
     lines: [
-      "Faculty of Technological Studies",
-      "Department of Information and Communication Technology"
-    ],
+  "Faculty of Technological Studies",
+  "Department of Information and Communication Technology",
+  "Level 1 – Semester 1 GPA: 3.77",
+  "Level 1 – Semester 2 GPA: 3.91",
+  "Level 2 – Semester 1 GPA: 3.89"
+],
     status: "Undergraduate Student",
     period: "2023 – Present"
   }
