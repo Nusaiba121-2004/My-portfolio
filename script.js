@@ -78,7 +78,6 @@
         ${e.highlights ? `<ul>${e.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>` : ""}
       </div></li>`).join("");
 
-  const D = PORTFOLIO;  
   /* ---------- Academic Performance ---------- */
   $("#academicGrid").innerHTML = D.academicPerformance.map((a) => `
     <div class="card card--info reveal">
