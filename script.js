@@ -110,9 +110,9 @@
   const list = (a) => `<ul class="checks">${a.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
   function openProject(i, trigger) {
     const p = D.projects[i];
-    const shots = p.screenshots && p.screenshots.length
-      ? p.screenshots.map((s) => `<img src="${esc(s)}" alt="${esc(p.title)} screenshot" loading="lazy">`).join("")
-      : [1, 2].map((n) => `<div class="shot">Screenshot ${n} placeholder<small>Add images in data.js</small></div>`).join("");
+   const shots = p.screenshots && p.screenshots.length
+  ? p.screenshots.map((s) => `<img src="${esc(s)}" alt="${esc(p.title)} screenshot" loading="lazy">`).join("")
+  : "";
     dlg.innerHTML = `
       <div class="dlg__head"><h3 id="dlgTitle">${esc(p.title)}</h3><button class="dlg__close" aria-label="Close details">${icon("x")}</button></div>
       <div class="dlg__body">
@@ -123,7 +123,7 @@
         <h4>Technologies Used</h4>
         ${p.technologies.length ? `<p class="chips">${p.technologies.map((t) => `<span>${esc(t)}</span>`).join("")}</p>` : '<p class="muted">Technologies will be added soon.</p>'}
         ${p.contribution ? `<h4>My Contribution</h4><p>${esc(p.contribution)}</p>` : ""}
-        <h4>Screenshots</h4><div class="shots">${shots}</div>
+       ${shots ? `<h4>Screenshots</h4><div class="shots">${shots}</div>` : ""}
         <p>${p.github ? `<a class="btn btn--primary btn--sm" href="${esc(p.github)}" target="_blank" rel="noopener noreferrer">${icon("github")} View on GitHub</a>` : `<span class="btn btn--disabled btn--sm" aria-disabled="true">${icon("github")} GitHub link coming soon</span>`}</p>
       </div>`;
     dlg.showModal();
