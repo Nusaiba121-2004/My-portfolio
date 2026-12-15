@@ -85,7 +85,8 @@ education: [
 
   projects: [
     {
-      id: "bookshelf", icon: "book", hue: 262,
+      id: "bookshelf",
+      image: "assets/images/projects/Bookshelf Organizer.jpeg",
       title: "Smart Bookshelf Organizer",
       summary: "A system to manage and organise books, check availability and track borrowed books.",
       overview: "A Smart Bookshelf Organizer is a system designed to help users manage and organize books efficiently. It helps users find books easily, check book availability, manage borrowed books, and organize books according to categories.",
@@ -97,7 +98,8 @@ education: [
       screenshots: ["assets/images/projects/bookshelf.jpeg"]    
     },
     {
-      id: "research", icon: "clipboard", hue: 280,
+     id: "research",
+      image: "assets/images/projects/Research Management.jpeg",
       title: "Student Research Management System",
       summary: "A software application to manage student research projects, supervisors and progress.",
       overview: "A Student Research Management System is a software application designed to manage student research projects efficiently. It helps organize student information, research projects, supervisor details, and project progress.",
@@ -107,9 +109,8 @@ education: [
     },
     
 {
-  id: "student-result",
-  icon: "cap",
-  hue: 210,
+ id: "student-result",
+  image: "assets/images/projects/Result Management.jpeg",
   title: "Student Result Management System",
   summary: "A Java-based application designed to manage student details, subject marks, and examination results.",
   overview: "A Student Result Management System developed using Java to manage student information and examination results. The system helps calculate total marks, average marks, and grades, making result management easier and more efficient.",
