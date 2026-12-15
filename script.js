@@ -98,7 +98,10 @@
       </ul></article>`).join("");
 
   /* ---------- Projects ---------- */
-  const art = (p) => `<div class="proj__art" style="--h:${p.hue}">${icon(p.icon)}</div>`;
+  const art = (p) => `
+  <div class="proj__art">
+    <img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">
+  </div>`;
   $("#projectGrid").innerHTML = D.projects.map((p, i) => `
     <article class="card proj reveal">${art(p)}
       <div class="proj__body"><span class="muted">Project ${String(i + 1).padStart(2, "0")}</span>
