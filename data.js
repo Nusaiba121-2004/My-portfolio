@@ -5,7 +5,7 @@ const PORTFOLIO = {
   heroIntro:
     "I am an undergraduate student at the University of Vavuniya, Faculty of Technological Studies. I am passionate about technology, programming, and software development. I enjoy learning new technologies, developing practical projects, and improving my technical skills. My goal is to become a skilled Software Developer and create useful software solutions.",
 
-  photo: "assets/images/profile.jpg",
+  photo: "assets/images/profile.jpeg",
   cvFile: "assets/cv/Nusaiba.pdf",
 
   formEndpoint: "https://formspree.io/f/xwlbblvz",
