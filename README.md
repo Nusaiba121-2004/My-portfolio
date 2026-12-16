@@ -43,5 +43,5 @@ Edit the required content in `data.js` or update the relevant HTML, CSS and Java
 **Abdul Jabbar Fathima Nusaiba**
 
 - Email: ajfnusaiba2004@gmail.com
-- [LinkedIn](https://www.linkedin.com/in/fathima-nusaiba-408bb5452)
+- [LinkedIn]https://www.linkedin.com/in/fathima-nusaiba-408bb5452
 - [GitHub](https://github.com/Nusaiba121-2004)
